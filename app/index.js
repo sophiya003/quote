@@ -50,10 +50,6 @@ const prevQuoteBtn = document.getElementById("prevquote");
 const randomQuoteBtn = document.getElementById("randomquote");
 
 
-function loadCategoryOptions() {
-    const categories = ['all', ...new Set(QUOTES.map(quote => quote.category))]
-    categorySelection.innerHTML = categories.map( c => `<option value="${c}">${c}</option>`).join("");
-}
 
 
 

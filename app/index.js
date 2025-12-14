@@ -48,7 +48,7 @@ const themeToggle = document.getElementById("theme-toggle");
 const nextQuoteBtn = document.getElementById("nextquote");
 const prevQuoteBtn = document.getElementById("prevquote");
 const randomQuoteBtn = document.getElementById("randomquote");
-
+const counter = document.getElementById("counter");
 
 function loadCategoryOptions() {
     const categories = ['all', ...new Set(QUOTES.map(quote => quote.category))]
@@ -67,10 +67,9 @@ return QUOTES.filter(q => q.category === appState.currentCategory);
 function showQuote() {
 const list = getFilteredQuotes();
 const q = list[appState.currentIndex % list.length];
-
-
 quoteBox.textContent = q.text;
 authorBox.textContent = `— ${q.author}`;
+ counter.textContent = `Quote ${appState.currentIndex + 1} of ${list.length}`;
 quoteBox.style.fontSize = appState.fontSize + "rem";
 }
 

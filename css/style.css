@@ -7,6 +7,14 @@
   --shadow: rgba(0, 0, 0, 0.08);
 }
 
+body.dark-mode {
+  --bg: #1e1e1e;
+  --text: #ffffff;
+  --box-bg: #333333;
+  --btn-bg: #444444;
+  --btn-text: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
 
 * {
   box-sizing: border-box;

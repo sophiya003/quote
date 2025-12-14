@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+         <h1>QUOTE GENERATOR</h1>
+
+         <div class="select-rows">
+            <select id="cateogry"></select>
+            <button id="nextquote">Next</button>
+            <button id="prevquote">Previous</button>
+            <button id ="randomquote">Random</button>
+         </div>
+         
+         <div id="quote-box" class="quote-box" aria-live="polite"></div>
+         <div id="author-box" class="author-box"></div>
+
+         <div class="font-controller">
+            <button id="increase-font">A+</button>
+            <button id="decrease-font">A-</button>
+         </div>
+        
+        <div class="top-bar">
+        <label class="switch">
+            <input type="checkbox" id="theme-toggle">
+            <span class="slider round"></span>
+            <span class="mode-label">Dark Mode</span>
+        </label>
+        </div>
+
+
+
+
+    </div>
+    <script src="app/index.js"></script>
+    
+</body>
+</html>

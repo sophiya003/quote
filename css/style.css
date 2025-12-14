@@ -7,14 +7,6 @@
   --shadow: rgba(0, 0, 0, 0.08);
 }
 
-body.dark-mode {
-  --bg: #1e1e1e;
-  --text: #ffffff;
-  --box-bg: #333333;
-  --btn-bg: #444444;
-  --btn-text: #ffffff;
-  --shadow: rgba(0, 0, 0, 0.4);
-}
 
 * {
   box-sizing: border-box;
@@ -51,8 +43,7 @@ body {
   min-height: 90px;
   box-shadow: 0 12px 30px var(--shadow);
   animation: fadeIn 0.3s ease;
-  transition: opacity 0.25s ease, transform 0.25s ease;
-
+  
 }
 
 .author-box {

@@ -1,0 +1,158 @@
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+  --box-bg: #f3f3f3;
+  --btn-bg: #222222;
+  --btn-text: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+body.dark-mode {
+  --bg: #1e1e1e;
+  --text: #ffffff;
+  --box-bg: #333333;
+  --btn-bg: #444444;
+  --btn-text: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  transition: background-color 0.4s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.quote-box {
+  background: var(--box-bg);
+  padding: 24px;
+  border-radius: 14px;
+  font-size: 1.4rem;
+  min-height: 90px;
+  box-shadow: 0 12px 30px var(--shadow);
+  animation: fadeIn 0.3s ease;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+
+}
+
+.author-box {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+.controls-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button,
+select {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+select {
+  background: var(--box-bg);
+  color: var(--text);
+}
+
+.font-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.switch {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  width: 48px;
+  height: 24px;
+  z-index: 999;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #4caf50;
+}
+
+input:checked + .slider::before {
+  transform: translateX(24px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

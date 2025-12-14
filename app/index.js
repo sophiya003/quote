@@ -118,6 +118,15 @@ categorySelection.onchange = () => {
 
 }
 
+increaseFontBtn.onclick = () => {
+    appState.fontSize += 0.1;
+    showQuote();
+}
+
+decreaseFontBtn.onclick = () => {
+    appState.fontSize -= 0.1;
+    showQuote();
+}
 
 themeToggle.onchange = () => {
     if(themeToggle.checked){
